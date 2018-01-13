@@ -6,7 +6,7 @@
    - Auto-link to relevant information (BGG for board games, for example)
 - Share a list publicly for viewing (not editable, but is viewable)
 
-# Wishlist
+# Wishlist (non-priority sorted)
 - Locations
    - Item Locating (Give it a home)
       - Manual Entry
@@ -34,5 +34,6 @@
    - Data analysis reports (D3)
    - Real Time Tag tracking
       - BLE? RFID readers hoping to catch a read?
+   - Log movements and modifications in transaction log (The who, what, when, where, why) for auditing
 
   
