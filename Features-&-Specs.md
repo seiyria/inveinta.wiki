@@ -20,6 +20,8 @@
       - Should not allow for a graph (acyclic or otherwise).
       - Should probably have a limit to depth (4 or so)
    - Location Types
+   - Reports
+      - d3.js or similar for showing an advanced tree view of location structure
 - Items
    - Serial number / identifier (can't be a quantity item if unique identification)
    - Can be grouped into bundles with other items
@@ -29,5 +31,8 @@
       - Maybe a configurable reservation system
    - Can be tagged with meta-data (type of item, etc)
    - Freeform item notes for note reasons
+   - Data analysis reports (D3)
+   - Real Time Tag tracking
+      - BLE? RFID readers hoping to catch a read?
 
   
