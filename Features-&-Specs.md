@@ -4,7 +4,7 @@
 - Items sorted into arbitrary categories (first: defined by us, eventually: custom categories defined by users. first categories: household items, board games, video games, electronic items, for sale - everything is a mixin that adds fields to the data table)
    - CRUD interface for adding items in each of these categories
    - Auto-link to relevant information (BGG for board games, for example)
-- Share a list publicly for viewing (not editable, but is viewable)
+- Share a list publicly for viewing (not editable, but is viewable - should allow for filtering down to displaying specific fields, and specific records where applicable)
 
 # Wishlist (non-priority sorted)
 - Locations
