@@ -7,4 +7,27 @@
 - Share a list publicly for viewing (not editable, but is viewable)
 
 # Wishlist
-TBD.
+- Locations
+   - Item Locating (Give it a home)
+      - Manual Entry
+      - QR Locations where you can scan in an item using a device camera
+      - NFC scanning
+      - Import from CSV, JSON, etc
+   - Can be limited to specific item types and reject other types with error
+      - Collection restriction?
+   - Heirachy
+      - Can be nested (Example : Room 103 -> Shelf A -> Area 1)
+      - Should not allow for a graph (acyclic or otherwise).
+      - Should probably have a limit to depth (4 or so)
+   - Location Types
+- Items
+   - Serial number / identifier (can't be a quantity item if unique identification)
+   - Can be grouped into bundles with other items
+   - Can be associated with NFC or QR codes for quicker scanning
+   - Can be borrowed out to a 'member' with time based return
+      - Should be able to furnish a report
+      - Maybe a configurable reservation system
+   - Can be tagged with meta-data (type of item, etc)
+   - Freeform item notes for note reasons
+
+  
