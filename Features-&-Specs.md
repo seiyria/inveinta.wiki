@@ -22,6 +22,8 @@
    - Location Types
    - Reports
       - d3.js or similar for showing an advanced tree view of location structure
+   - Log changes in a transaction log for auditing (The who, what, when, where, why)
+      - Use UTC, trust me
 - Items
    - Serial number / identifier (can't be a quantity item if unique identification)
    - Can be grouped into bundles with other items
@@ -34,6 +36,7 @@
    - Data analysis reports (D3)
    - Real Time Tag tracking
       - BLE? RFID readers hoping to catch a read?
-   - Log movements and modifications in transaction log (The who, what, when, where, why) for auditing
+   - Log movements and modifications in transaction log  for auditing (The who, what, when, where, why)
+      - Use UTC, trust me
 
   
