@@ -38,5 +38,6 @@
       - BLE? RFID readers hoping to catch a read?
    - Log movements and modifications in transaction log  for auditing (The who, what, when, where, why)
       - Use UTC, trust me
-
+- Features
+   - CSV Import
   
